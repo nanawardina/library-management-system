@@ -1,0 +1,65 @@
+name: Change Request (CR)
+description: Formal Change Request for LibraTrack Library Management System
+title: "[CR-XXX] "
+labels: ["change-request"]
+body:
+  - type: input
+    id: cr-id
+    attributes:
+      label: CR ID
+      placeholder: "CR-001"
+    validations:
+      required: true
+  - type: input
+    id: requester
+    attributes:
+      label: Requester
+      placeholder: "Head Librarian"
+    validations:
+      required: true
+  - type: input
+    id: submission-date
+    attributes:
+      label: Submission Date
+      placeholder: "2026-12-13"
+    validations:
+      required: true
+  - type: input
+    id: affected-cis
+    attributes:
+      label: Affected Configuration Items
+      placeholder: "LIB-SRC-001, LIB-TST-001"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description of Change
+    validations:
+      required: true
+  - type: textarea
+    id: justification
+    attributes:
+      label: Justification
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority Level
+      options:
+        - Critical
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact Analysis (Cost / Time / Risk / Functionality)
+      value: |
+        - Cost:
+        - Time (Schedule):
+        - Risk (Technical/Security):
+        - Functionality:
