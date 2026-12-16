@@ -1,3 +1,0 @@
-Library Management System
-Borrowing Limit: 4 books
-Status: Active
