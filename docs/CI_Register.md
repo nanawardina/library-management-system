@@ -30,9 +30,9 @@
 |---|---|---|---|---|---|---|---|
 | LMS-REQ-001 | Software Requirements Specification (Functional and Non-Functional) | Requirement | docs/requirements/SRS.md | 0.1.0 | v1.0.0-req | Project Manager | Draft |
 | LMS-REQ-002 | User Requirements Specification | Requirement | docs/requirements/URS.md | 0.1.0 | v1.0.0-req | Project Manager | Planned |
-| LMS-DES-001 | System Architecture Diagram | Design | docs/design/Architecture.png | 0.1.0 | v1.0.0-des | System/Security Architect | Planned |
-| LMS-DES-002 | Entity Relationship Diagram (ERD) | Design | docs/design/ERD.png | 0.1.0 | v1.0.0-des | System/Security Architect | Planned |
-| LMS-DES-003 | UML Use Case Diagram | Design | docs/design/UseCase.png | 0.1.0 | v1.0.0-des | System/Security Architect | Planned |
+| LMS-DES-001 | System Architecture Diagram | Design | docs/design/Architecture.md | 0.1.0 | v1.0.0-des | System/Security Architect | Planned |
+| LMS-DES-002 | Entity Relationship Diagram (ERD) | Design | docs/design/ERD.md | 0.1.0 | v1.0.0-des | System/Security Architect | Planned |
+| LMS-DES-003 | UML Use Case Diagram | Design | docs/design/UseCase.md | 0.1.0 | v1.0.0-des | System/Security Architect | Planned |
 | LMS-DES-004 | Software Design Document (SDD) | Design | docs/design/SDD.md | 0.1.0 | v1.0.0-des | System/Security Architect | Planned |
 | LMS-SRC-001 | Login Module | Source Code | src/login/ | 0.1.0 | v1.0.0-prod | Lead Developer | Planned |
 | LMS-SRC-002 | Book Module | Source Code | src/books/ | 0.1.0 | v1.0.0-prod | Lead Developer | Planned |
