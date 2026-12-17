@@ -1,8 +1,8 @@
-\# Configuration Change Control Procedure
+# Configuration Change Control Procedure
 
 
 
-\## B.3 Tiered Approval Process
+## B.3 Tiered Approval Process
 
 
 
@@ -14,29 +14,21 @@ The Project Manager (PM) is responsible for approving minor changes with low imp
 
 
 
-\### B.3.1 Change Request Approval Matrix
+### B.3.1 Change Request Approval Matrix
+
+| CR ID | Change Request | Approval Authority | Final Decision | Approval Justification |
+|---|---|---|---|---|
+| CR001 | Role-Based Access Control (RBAC) and Password Hashing | CCB | Approved by CCB | This change affects user authentication, access permissions, and system security. |
+| CR002 | Student Book Borrowing Limit and Overdue Block Check | CCB | Approved by CCB | This change modifies the main borrowing process and introduces a maximum borrowing limit of 3 books and overdue restrictions. |
+| CR003 | Transaction Audit Log and Monthly Report Export | CCB | Approved by CCB | This change introduces audit logging and report export functionality, requiring integration and performance consideration. |
+| CR004 | Case-Insensitive Book Search and Input Validation Fix | PM | Deferred by PM | This is a low-priority change. Its implementation is postponed and may be considered for a future release. |
+
+
+### B.3.2 Approval Responsibilities
 
 
 
-| CR ID | Change Request | Approval Level | Approval Justification |
-
-|---|---|---|---|
-
-| CR001 | Role-Based Access Control (RBAC) and Password Hashing | CCB | This change affects user authentication, access permissions, and system security. It requires a detailed review before implementation. |
-
-| CR002 | Student Book Borrowing Limit and Overdue Block Check | CCB | This change modifies the main borrowing process and introduces new borrowing restrictions that require functional and boundary testing. |
-
-| CR003 | Transaction Audit Log and Monthly Report Export | CCB | This change introduces audit logging and report export functionality, requiring integration and performance consideration. |
-
-| CR004 | Case-Insensitive Book Search and Input Validation Fix | PM | This is a minor bug fix with very low cost, schedule impact, and technical risk. It can be completed within the current sprint. |
-
-
-
-\### B.3.2 Approval Responsibilities
-
-
-
-\*\*Project Manager (PM)\*\*
+**Project Manager (PM)**
 
 
 
@@ -44,7 +36,7 @@ The Project Manager reviews minor change requests, confirms that they fit within
 
 
 
-\*\*Change Control Board (CCB)\*\*
+**Change Control Board (CCB)**
 
 
 
@@ -52,25 +44,34 @@ The Change Control Board reviews changes with broader project implications. The 
 
 
 
-\### B.3.3 Approval Workflow
+### B.3.3 Approval Workflow
 
 
 
-1\. The originator submits a Digital Change Request with its description and justification.
+1. The originator submits a Digital Change Request with its description and justification.
 
-2\. The Project Manager and relevant team members review the impact analysis.
+2. The Project Manager and relevant team members review the impact analysis.
 
-3\. The CR is assigned to the appropriate approval level based on its impact.
+3. The CR is assigned to the appropriate approval level based on its impact.
 
-4\. The PM or CCB reviews and records the approval decision.
+4. The PM or CCB reviews and records the approval decision.
 
-5\. Once approved, the Lead Developer can begin implementation using the assigned GitHub issue and feature branch.
+5. Once approved, the Lead Developer can begin implementation using the assigned GitHub issue and feature branch.
 
-6\. If rejected, the change request must not proceed to implementation until it is reviewed and resubmitted.
+6. If rejected, the change request must not proceed to implementation until it is reviewed and resubmitted.
 
 
 
-\## B.4 Check-Out, Check-In and Merge Conflict Resolution
+### B.3.4 Change Implementation Status
+
+
+The implementation of CR001, CR002, and CR003 is conducted through simulation only for the purpose of demonstrating the configuration management and change control process. No actual source code modification or functional implementation is required for these change requests.
+
+CR004, which involves Case-Insensitive Book Search and Input Validation Fix, is deferred by the Project Manager due to its low priority. It is excluded from release v1.1.0 and may be reconsidered for a future release. The target release is Future Release – TBD.
+
+
+
+## B.4 Check-Out, Check-In and Merge Conflict Resolution
 
 
 
@@ -78,7 +79,7 @@ Git is used as the version control system to manage source code changes and supp
 
 
 
-\### B.4.1 Check-Out Procedure
+### B.4.1 Check-Out Procedure
 
 
 
@@ -90,15 +91,15 @@ The Lead Developer follows these steps:
 
 
 
-1\. Open the local Library Management System repository.
+1. Open the local Library Management System repository.
 
-2\. Retrieve the latest changes from the remote repository.
+2. Retrieve the latest changes from the remote repository.
 
-3\. Switch to the develop branch.
+3. Switch to the develop branch.
 
-4\. Pull the latest version of develop.
+4. Pull the latest version of develop.
 
-5\. Switch to the feature branch assigned to the approved CR.
+5. Switch to the feature branch assigned to the approved CR.
 
 
 
@@ -124,7 +125,7 @@ The branch name must match the approved CR being implemented.
 
 
 
-\### B.4.2 Check-In Procedure
+### B.4.2 Check-In Procedure
 
 
 
@@ -136,17 +137,17 @@ The Lead Developer follows these steps:
 
 
 
-1\. Review the modified files.
+1. Review the modified files.
 
-2\. Run relevant tests to ensure that the changes work correctly.
+2. Run relevant tests to ensure that the changes work correctly.
 
-3\. Stage the approved changes.
+3. Stage the approved changes.
 
-4\. Commit the changes with a meaningful message.
+4. Commit the changes with a meaningful message.
 
-5\. Push the feature branch to GitHub.
+5. Push the feature branch to GitHub.
 
-6\. Create a Pull Request targeting the develop branch.
+6. Create a Pull Request targeting the develop branch.
 
 
 
@@ -170,9 +171,10 @@ git push -u origin feature/cr001-role-based-access-control
 
 The Pull Request is reviewed before the changes are merged into develop.
 
+For simulated change requests, check-in activities are demonstrated using documentation updates and Git version control operations. Actual source code implementation is not required. The commit history and GitHub Pull Requests serve as evidence of the configuration management process.
 
 
-\### B.4.3 Merge Conflict Resolution
+### B.4.3 Merge Conflict Resolution
 
 
 
@@ -184,23 +186,23 @@ The Lead Developer resolves merge conflicts using the following procedure:
 
 
 
-1\. Update the local develop branch with the latest changes.
+1. Update the local develop branch with the latest changes.
 
-2\. Switch back to the feature branch.
+2. Switch back to the feature branch.
 
-3\. Merge develop into the feature branch.
+3. Merge develop into the feature branch.
 
-4\. Identify the files containing merge conflicts.
+4. Identify the files containing merge conflicts.
 
-5\. Open the conflicted files and review the conflicting changes.
+5. Open the conflicted files and review the conflicting changes.
 
-6\. Edit the files to combine the correct changes and remove Git conflict markers.
+6. Edit the files to combine the correct changes and remove Git conflict markers.
 
-7\. Run tests to verify that the resolved code works correctly.
+7. Run tests to verify that the resolved code works correctly.
 
-8\. Stage the resolved files and commit the resolution.
+8. Stage the resolved files and commit the resolution.
 
-9\. Push the updated feature branch and continue the Pull Request review.
+9. Push the updated feature branch and continue the Pull Request review.
 
 
 
@@ -236,9 +238,12 @@ git push
 
 ```
 
+**CR002 Borrowing Limit Clarification**
+
+During the merge conflict demonstration, the value of 4 books was used only as a temporary dummy value for local demonstration purposes. The final approved borrowing limit for CR002 is 3 books. Therefore, the value of 3 books must be retained as the official configuration value to ensure consistency across the project documentation.
 
 
-\### B.4.4 Merge Control
+### B.4.4 Merge Control
 
 
 
