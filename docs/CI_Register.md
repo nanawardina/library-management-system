@@ -39,8 +39,7 @@
 | LMS-CFG-001 | CI Workflow (YAML) | Configuration | .github/workflows/ci.yml | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Planned |
 | LMS-CFG-002 | Application Configuration (fine rate, loan period) | Configuration | config/app.yaml | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Planned |
 | LMS-CFG-003 | Database Connection Configuration | Configuration | config/database.json | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Planned |
-| LMS-DB-001 | Database Script | Database | database/schema.sql | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Planned |
-| LMS-TST-001 | Test Cases | Test | tests/TestCases.md | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Planned |
+| LMS-DB-001 | Database Script | Database | database/schema.sql | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Existing || LMS-TST-001 | Test Cases | Test | tests/TestCases.md | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Planned |
 | LMS-TST-002 | Unit Tests | Test | tests/unit/ | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Planned |
 | LMS-TST-003 | QA Test Results Report | Test | tests/QA_Test_Results.md | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Planned |
-| LMS-DOC-001 | Release Notes | Documentation | RELEASE_NOTES.md | 0.1.0 | v1
+| LMS-DOC-001 | Release Notes | Documentation | RELEASE_NOTES.md | 0.1.0 | v1.0.0-prod | Pending | Configuration Manager | Planned |
