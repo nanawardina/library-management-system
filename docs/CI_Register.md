@@ -17,6 +17,7 @@
 | DOC | Other controlled document (e.g. Release Notes) |
 
 **Version format:** `MAJOR.MINOR.PATCH`
+
 - MAJOR: baseline-level or breaking change
 - MINOR: new feature or approved enhancement (via CR)
 - PATCH: defect fix or small correction
@@ -36,7 +37,8 @@
 | LMS-SRC-001 | Login Module | Source Code | src/login/ | 0.1.0 | v1.0.0-prod | Lead Developer | Planned |
 | LMS-SRC-002 | Book Module | Source Code | src/books/ | 0.1.0 | v1.0.0-prod | Lead Developer | Planned |
 | LMS-SRC-003 | Borrow/Return Module | Source Code | src/borrow/ | 0.1.0 | v1.0.0-prod | Lead Developer | Planned |
-| LMS-CFG-001 | CI Workflow (YAML) | Configuration | .github/workflows/ci.yml | 0.1.0 | v1.0.0-prod | QA Lead | Planned |
+| LMS-SRC-004 | Audit Log and Reporting Module | Source Code | src/audit-report/ | 0.1.0 | v1.0.0-prod | Lead Developer | Planned |
+| LMS-CFG-001 | CI Workflow (YAML) | Configuration | .github/workflows/libraTrack-ci.yml | 0.1.0 | v1.0.0-prod | QA Lead | Configured |
 | LMS-CFG-002 | Application Configuration (fine rate, loan period) | Configuration | config/app.yaml | 0.1.0 | v1.0.0-prod | Lead Developer | Planned |
 | LMS-DB-001 | Database Script | Database | database/schema.sql | 0.1.0 | v1.0.0-prod | Lead Developer | Planned |
 | LMS-TST-001 | Test Cases | Test | tests/TestCases.md | 0.1.0 | v1.0.0-prod | QA Lead | Planned |
