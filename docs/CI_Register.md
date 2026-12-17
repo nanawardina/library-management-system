@@ -48,3 +48,7 @@
 | LMS-TST-002 | Unit Tests | Test | `tests/unit/` | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Planned |
 | LMS-TST-003 | QA Test Results Report | Test | `tests/QA_Test_Results.md` | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Planned |
 | LMS-DOC-001 | Release Notes | Documentation | `RELEASE_NOTES.md` | 0.1.0 | v1.0.0-prod | Pending | Configuration Manager | Planned |
+
+## 3. Update Rule
+
+A CI version may only change through an approved Pull Request. When a baseline is formally established, the CI versions included in that baseline are updated and recorded here with the corresponding tag and commit hash.
