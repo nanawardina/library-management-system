@@ -17,30 +17,34 @@
 | DOC | Other controlled document (e.g. Release Notes) |
 
 **Version format:** `MAJOR.MINOR.PATCH`
-- MAJOR: baseline-level or breaking change
-- MINOR: new feature or approved enhancement (via CR)
-- PATCH: defect fix or small correction
 
-**Baseline tags:** `v1.0.0-req` (Requirement), `v1.0.0-des` (Design), `v1.0.0-prod` (Product)
+- MAJOR: Baseline-level or breaking change.
+- MINOR: New feature or approved enhancement through Change Request (CR).
+- PATCH: Defect fix or minor correction.
+
+**Baseline tags:**
+- `v1.0.0-req` – Requirement Baseline
+- `v1.0.0-des` – Design Baseline
+- `v1.0.0-prod` – Product Baseline
 
 ## 2. CI Register
 
 | CI ID | Item | Type | Location | Version | Baseline | Baseline Status | Owner | Status |
 |---|---|---|---|---|---|---|---|---|
-| LMS-REQ-001 | Software Requirements Specification (Functional and Non-Functional) | Requirement | docs/requirements/SRS.md | 0.1.0 | v1.0.0-req | Pending | Project Manager | Draft |
-| LMS-REQ-002 | User Requirements Specification | Requirement | docs/requirements/URS.md | 0.1.0 | v1.0.0-req | Pending | Project Manager | Planned |
-| LMS-DES-001 | System Architecture Diagram | Design | docs/design/Architecture.png | 0.1.0 | v1.0.0-des | Pending | System/Security Architect | Planned |
-| LMS-DES-002 | Entity Relationship Diagram (ERD) | Design | docs/design/ERD.png | 0.1.0 | v1.0.0-des | Pending | System/Security Architect | Planned |
-| LMS-DES-003 | UML Use Case Diagram | Design | docs/design/UseCase.png | 0.1.0 | v1.0.0-des | Pending | System/Security Architect | Planned |
-| LMS-DES-004 | Software Design Document (SDD) | Design | docs/design/SDD.md | 0.1.0 | v1.0.0-des | Pending | System/Security Architect | Planned |
-| LMS-SRC-001 | Login Module | Source Code | src/login/ | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Planned |
-| LMS-SRC-002 | Book Module | Source Code | src/books/ | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Planned |
-| LMS-SRC-003 | Borrow/Return Module | Source Code | src/borrow/ | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Planned |
-| LMS-CFG-001 | CI Workflow (YAML) | Configuration | .github/workflows/ci.yml | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Planned |
-| LMS-CFG-002 | Application Configuration (fine rate, loan period) | Configuration | config/app.yaml | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Planned |
-| LMS-CFG-003 | Database Connection Configuration | Configuration | config/database.json | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Planned |
-| LMS-DB-001 | Database Script | Database | database/schema.sql | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Existing |
-| LMS-TST-001 | Test Cases | Test | tests/TestCases.md | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Existing |
-| LMS-TST-002 | Unit Tests | Test | tests/unit/ | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Planned |
-| LMS-TST-003 | QA Test Results Report | Test | tests/QA_Test_Results.md | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Planned |
-| LMS-DOC-001 | Release Notes | Documentation | RELEASE_NOTES.md | 0.1.0 | v1.0.0-prod | Pending | Configuration Manager | Planned |
+| LMS-REQ-001 | Software Requirements Specification (SRS) | Requirement | `docs/requirements/SRS.md` | 0.1.0 | v1.0.0-req | Pending | Project Manager | Existing |
+| LMS-REQ-002 | User Requirements Specification (URS) | Requirement | `docs/requirements/URS.md` | 0.1.0 | v1.0.0-req | Pending | Project Manager | Planned |
+| LMS-DES-001 | System Architecture Diagram | Design | `docs/design/Architecture.png` | 0.1.0 | v1.0.0-des | Pending | System/Security Architect | Planned |
+| LMS-DES-002 | Entity Relationship Diagram (ERD) | Design | `docs/design/ERD.png` | 0.1.0 | v1.0.0-des | Pending | System/Security Architect | Planned |
+| LMS-DES-003 | UML Use Case Diagram | Design | `docs/design/UseCase.png` | 0.1.0 | v1.0.0-des | Pending | System/Security Architect | Planned |
+| LMS-DES-004 | Software Design Document (SDD) | Design | `docs/design/SDD.md` | 0.1.0 | v1.0.0-des | Pending | System/Security Architect | Planned |
+| LMS-SRC-001 | Login Module | Source Code | `src/login/` | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Planned |
+| LMS-SRC-002 | Book Module | Source Code | `src/books/` | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Planned |
+| LMS-SRC-003 | Borrow/Return Module | Source Code | `src/borrow/` | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Planned |
+| LMS-CFG-001 | CI Workflow (YAML) | Configuration | `.github/workflows/ci.yml` | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Planned |
+| LMS-CFG-002 | Application Configuration (Fine Rate, Loan Period) | Configuration | `config/app.yaml` | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Planned |
+| LMS-CFG-003 | Database Connection Configuration | Configuration | `config/database.json` | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Planned |
+| LMS-DB-001 | Database Script | Database | `database/schema.sql` | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Existing |
+| LMS-TST-001 | Test Cases | Test | `tests/TestCases.md` | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Existing |
+| LMS-TST-002 | Unit Tests | Test | `tests/unit/` | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Planned |
+| LMS-TST-003 | QA Test Results Report | Test | `tests/QA_Test_Results.md` | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Planned |
+| LMS-DOC-001 | Release Notes | Documentation | `RELEASE_NOTES.md` | 0.1.0 | v1.0.0-prod | Pending | Configuration Manager | Planned |
