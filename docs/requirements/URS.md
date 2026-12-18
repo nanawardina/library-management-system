@@ -21,15 +21,16 @@ The system supports the following user categories:
 
 ## 3. User Requirements
 
-| ID | User Requirement |
-|---|---|
-| UR-001 | Users shall be able to log in to the system using their registered credentials. |
-| UR-002 | Administrators shall be able to manage system user accounts and access. |
-| UR-003 | Librarians shall be able to add, update, view, and manage book records. |
-| UR-004 | Librarians shall be able to register and manage library member information. |
-| UR-005 | Librarians shall be able to record book borrowing and returning transactions. |
-| UR-006 | The system shall calculate overdue fines for books returned after their due dates. |
-| UR-007 | Authorized users shall be able to view and generate library record reports. |
+| ID     | User Requirement                                                                                                     |
+| ------ | -------------------------------------------------------------------------------------------------------------------- |
+| UR-001 | The system shall allow users to log in using their registered credentials.                                           |
+| UR-002 | The system shall allow administrators to manage user accounts and access permissions.                                |
+| UR-003 | The system shall allow librarians to manage book information, including adding, updating, and deleting book records. |
+| UR-004 | The system shall allow librarians to register and manage library members.                                            |
+| UR-005 | The system shall allow librarians to record book borrowing transactions.                                             |
+| UR-006 | The system shall allow librarians to record book return transactions.                                             |
+| UR-007 | The system shall automatically calculate overdue fines for late book returns.                                        |
+| UR-008 | The system shall allow authorized users to view and generate library reports.                                        |
 
 ## 4. Non-Functional User Expectations
 
