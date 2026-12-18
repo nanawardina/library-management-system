@@ -1,10 +1,11 @@
+
 # Software Design Document (SDD)
 
 **Project Name:** LibraTrack Library Management System  
 **Document ID:** LMS-DES-004  
 **Version:** 0.1.0  
 **Status:** Draft  
-**Baseline:** v1.0.0-des
+**Target Baseline:** v1.0.0-des
 
 ## 1. Introduction
 
@@ -14,15 +15,15 @@ This document describes the proposed software design for the LibraTrack Library 
 
 ### 1.2 Scope
 
-LibraTrack is a proposed library management system designed to support basic library operations, including user authentication, book management, member registration, borrowing and returning transactions, overdue fine calculation, and report generation.
+LibraTrack is a simulated Library Management System designed to demonstrate basic library operations using dummy data. Its proposed functionalities include user authentication, book management, member registration, borrowing and returning transactions, overdue fine calculation, and report generation.
 
 ## 2. System Architecture
 
-The system follows a proposed three-tier architecture:
+The system adopts a proposed three-tier architecture:
 
-- **Presentation Layer:** Provides the user interface for administrators, librarians, and library members.
-- **Application Layer:** Handles system authentication, library management operations, borrowing transactions, fine calculation, and reporting.
-- **Database Layer:** Stores user, member, book, borrowing, and fine records.
+- **Presentation Layer:** Provides the proposed user interface for administrators, librarians, and library members.
+- **Application Layer:** Represents the system functionalities, including authentication, library management operations, borrowing transactions, fine calculation, and reporting.
+- **Database Layer:** Represents the storage structure for user, member, book, borrowing, and fine records using dummy data.
 
 The architecture is documented in `Architecture.md`.
 
@@ -36,12 +37,12 @@ The architecture is documented in `Architecture.md`.
 | Member Management Module | Handles library member registration and information. |
 | Borrowing Module | Records book borrowing transactions. |
 | Returning Module | Processes returned books and updates transaction records. |
-| Fine Management Module | Calculates overdue fines. |
+| Fine Management Module | Calculates overdue fines based on the proposed system rules. |
 | Reporting Module | Provides library records and transaction reports. |
 
 ## 4. Database Design
 
-The proposed database consists of five main entities:
+The proposed database design consists of five main entities:
 
 - User
 - Member
@@ -49,24 +50,25 @@ The proposed database consists of five main entities:
 - Borrowing
 - Fine
 
-The relationships between these entities are described in `ERD.md`.
+Each entity contains attributes and relationships as described in `ERD.md`. The database design is intended for dummy data and academic demonstration purposes.
 
 ## 5. User Interaction Design
 
-The system supports three proposed actors:
+The system identifies three proposed actors:
 
 - Administrator
 - Librarian
 - Library Member
 
-Their interactions with system functions are illustrated in `UseCase.md`.
+Their interactions with the system functionalities are illustrated in `UseCase.md`.
 
 ## 6. Design Constraints and Assumptions
 
-- The design is based on the proposed scope of the dummy LibraTrack system.
-- Actual implementation and database structures may differ from this proposed design.
-- Fine rates, borrowing periods, and user permissions require further confirmation.
-- The design may be revised following stakeholder review.
+- The design is based on the proposed scope of the simulated LibraTrack system.
+- Dummy data is used for academic demonstration purposes.
+- The design does not represent a fully operational library management system.
+- Fine rates, borrowing periods, and user permissions are proposed assumptions that require further confirmation.
+- The design may be revised following stakeholder review and approval.
 
 ## 7. Related Documents
 
