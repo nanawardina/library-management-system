@@ -43,7 +43,7 @@
 | LMS-SRC-004 | Audit Log and Reporting Module | Source Code | `src/audit-report/` | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Planned |
 | LMS-CFG-001 | CI Workflow (YAML) | Configuration | `.github/workflows/libraTrack-ci.yml` | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Configured |
 | LMS-CFG-002 | Application Configuration | Configuration | `config/app.yaml` | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Planned |
-| LMS-DB-001 | Database Script | Database | `database/schema.sql` | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Planned |
+| LMS-DB-001 | Database Script | Database | `database/schema.sql` | 0.1.0 | v1.0.0-prod | Pending | Lead Developer | Existing |
 | LMS-TST-001 | Test Cases | Test | `tests/TestCases.md` | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Existing |
 | LMS-TST-002 | Unit Tests | Test | `tests/` | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Planned |
 | LMS-TST-003 | QA Test Results Report | Test | `tests/QA_Test_Results.md` | 0.1.0 | v1.0.0-prod | Pending | QA Lead | Draft |
