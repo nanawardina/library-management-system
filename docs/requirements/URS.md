@@ -31,6 +31,18 @@ The system supports the following user categories:
 | UR-006 | The system shall allow librarians to record book return transactions.                                             |
 | UR-007 | The system shall automatically calculate overdue fines for late book returns.                                        |
 | UR-008 | The system shall allow authorized users to view and generate library reports.                                        |
+### 3.1 Requirement Traceability Matrix
+
+| User Requirement | Related Functional Requirement |
+|------------------|--------------------------------|
+| UR-001           | FR-001                         |
+| UR-002           | FR-002                         |
+| UR-003           | FR-003                         |
+| UR-004           | FR-004                         |
+| UR-005           | FR-005                         |
+| UR-006           | FR-006                         |
+| UR-007           | FR-007                         |
+| UR-008           | FR-008                         |
 
 ## 4. Non-Functional User Expectations
 
