@@ -28,7 +28,7 @@ CR001, CR002, and CR003 are approved by the Change Control Board (CCB) and condu
 
 | CR003 | Transaction Audit Log and Monthly Report Export | LMS-SRC-004, LMS-DB-001, LMS-TST-001 | src/audit-report/audit_log.py, src/audit-report/monthly_report.py | Approved by CCB | Simulation Only |
 
-| CR004 | Case-Insensitive Book Search and Input Validation Fix | LMS-SRC-002, LMS-TST-001 | src/books/search.py | Deferred by PM | Deferred – Future Release |
+| CR004 | Case-Insensitive Book Search and Input Validation Fix | LMS-SRC-002, LMS-TST-001 | src/books/search.py | Deferred by PM | Not Implemented – Future Release TBD |
 
 
 
@@ -82,7 +82,7 @@ This change request affects the Audit Log and Reporting Module, Database Script,
 
 
 
-This change request affects the Book Module and Test Cases. It is deferred by the Project Manager due to its low priority and excluded from release v1.1.0. It may be reconsidered for a future release.
+This change request affects the Book Module and Test Cases. However, it was deferred by the Project Manager (PM) due to its low priority. Therefore, it is excluded from release v1.1.0 and postponed to a future release, which has not yet been determined (TBD).
 
 
 
@@ -94,8 +94,9 @@ CR001, CR002, and CR003 are approved by the CCB but are implemented through simu
 
 
 
-CR004 is deferred by the PM and is not included in the current release or simulation scope.
+CR004 remains deferred by the Project Manager (PM), is not implemented or tested, and is excluded from release v1.1.0. It will be reconsidered for a future release (TBD).
 
 
 
 All proposed source code files are documented for traceability purposes only and do not represent completed software implementation.
+
