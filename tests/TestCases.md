@@ -1,58 +1,46 @@
-# Test Case Documentation – LibraTrack Library Management System
+
+# LibraTrack Test Cases
 
 **Document ID:** LMS-TST-001  
 **Version:** 0.1.0  
-**Owner:** QA Lead  
-**Target Release:** v1.1.0  
-**Status:** Draft – Proposed Test Cases
+**Status:** Draft  
+**Target Baseline:** v1.0.0-prod
 
-## 1. Purpose
+## 1. Introduction
 
-This document describes the proposed test cases for the change requests recorded in the LibraTrack Library Management System. The test cases support configuration status accounting, traceability and simulated verification activities.
+This document contains test cases for the proposed LibraTrack Library Management System. The test cases are designed to verify the expected system functionalities using dummy data for academic demonstration purposes.
 
-## 2. Test Scope
+## 2. Test Cases
 
-- CR001: Role-Based Access Control and Password Hashing
-- CR002: Student Book Borrowing Limit and Overdue Block Check
-- CR003: Transaction Audit Log and Monthly Report Export
-- CR004: Case-Insensitive Book Search and Input Validation Fix (Deferred)
+| Test Case ID | Requirement ID | Test Scenario | Test Steps | Expected Result | Actual Result | Status |
+|---|---|---|---|---|---|---|
+| TC-001 | FR-001 | Verify user login with valid credentials. | Enter valid dummy username and password, then click Login. | User can access the system successfully. | Not Tested | Not Executed |
+| TC-002 | FR-002 | Verify administrator can manage user accounts. | Log in as Administrator and add a dummy user account. | New user account is recorded successfully. | Not Tested | Not Executed |
+| TC-003 | FR-003 | Verify librarian can manage book information. | Log in as Librarian and add a dummy book record. | Book information is recorded successfully. | Not Tested | Not Executed |
+| TC-004 | FR-004 | Verify librarian can register a library member. | Enter dummy member details and submit the registration. | New member information is recorded successfully. | Not Tested | Not Executed |
+| TC-005 | FR-005 | Verify librarian can process book borrowing. | Select a registered member and an available book, then submit the borrowing transaction. | Borrowing record is created successfully. | Not Tested | Not Executed |
+| TC-006 | FR-006 | Verify librarian can process book returns. | Select an existing borrowing record and process the book return. | Return information is recorded and book availability is updated. | Not Tested | Not Executed |
+| TC-007 | FR-007 | Verify overdue fine calculation. | Select an overdue borrowing record and calculate the fine. | Fine amount is calculated according to the proposed fine rules. | Not Tested | Not Executed |
+| TC-008 | FR-008 | Verify administrator can view library reports. | Log in as Administrator and open the library reports section. | Library reports are displayed successfully. | Not Tested | Not Executed |
+| TC-009 | FR-001 | Verify login with invalid credentials. | Enter an incorrect dummy username or password and click Login. | System rejects the login attempt and displays an error message. | Not Tested | Not Executed |
+| TC-010 | FR-005 | Verify borrowing when a book is unavailable. | Attempt to borrow a book with zero available quantity. | System prevents the borrowing transaction. | Not Tested | Not Executed |
 
-## 3. Test Case Details
+## 3. Test Summary
 
-| Test Case ID | CR ID | Requirement ID | Test Scenario | Expected Result | Status |
-|---|---|---|---|---|---|
-| TC-001 | CR001 | FR-002, NFR-002 | Attempt to access a restricted function using an unauthorized role. | Access is denied. | Proposed |
-| TC-002 | CR001 | FR-001, NFR-002 | Check how user passwords are stored. | Passwords are stored as secure hashes instead of plain text. | Proposed |
-| TC-003 | CR002 | FR-005, NFR-005 | Attempt to borrow a fourth book when three books are already borrowed. | The borrowing request is rejected. | Proposed |
-| TC-004 | CR002 | FR-005 | Attempt to borrow a book while having overdue books. | The borrowing request is blocked. | Proposed |
-| TC-005 | CR003 | FR-008, NFR-004 | Perform a library transaction and check the audit log. | The transaction activity is recorded in the audit log. | Proposed |
-| TC-006 | CR003 | FR-008 | Export a monthly transaction report as an authorized user. | The monthly report is successfully exported. | Proposed |
-| TC-007 | CR004 | FR-003 | Search for the same book using uppercase and lowercase letters. | The same matching book records are displayed. | Deferred |
-| TC-008 | CR004 | FR-003, NFR-005 | Enter invalid input into the book management function. | Invalid input is rejected with an appropriate message. | Deferred |
+| Test Status | Total |
+|---|---:|
+| Passed | 0 |
+| Failed | 0 |
+| Not Executed | 10 |
+| Total Test Cases | 10 |
 
-## 4. Test Case Summary
+## 4. Testing Notes
 
-| Category | Total |
-|---|---|
-| Total Test Cases | 8 |
-| Proposed for Release v1.1.0 | 6 |
-| Deferred Test Cases | 2 |
-| Actual Application Tests Executed | 0 |
+- All test cases use dummy data.
+- Expected results describe the proposed system behaviour.
+- Actual execution has not been performed.
+- Test results will be updated when a working system is available.
 
-## 5. Pipeline Verification
+## 5. Approval Status
 
-The GitHub Actions CI pipeline performs repository file checks, documentation file checks and workflow file checks.
-
-The pipeline also demonstrates simulated testing scenarios for CR001, CR002 and CR003. CR004 is excluded because it has been deferred to a future release.
-
-## 6. Simulation Limitations
-
-This document is prepared as part of the simulated Software Configuration Management case study.
-
-The test cases describe proposed verification activities and expected results. No actual application testing, source code implementation or deployment has been performed.
-
-## 7. Approval Status
-
-Prepared by: QA Lead
-
-Current Status: Draft – Pending Review and Approval.
+**Current Status:** Draft – Pending Review and Approval.
